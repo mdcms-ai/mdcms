@@ -65,7 +65,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "dotenv": "^16.4.7",
     "elysia": "^1.4.25",
-    "jiti": "2.6.1",
+    "jiti": "2.7.0",
     "ora": "^8.0.0",
     "tslib": "^2.3.0",
     "yaml": "^2.8.2",
